@@ -10,7 +10,7 @@
 
 * 本项目提供的 SDK 接口需要使用者有一定的 Android 编程基础，并且对 Android NDK 有所了解；
 * 项目本身是一个 Android Studio 工程，可以导出 aar 包，也可以导出 jar + *.so 包提供 Eclipse 用户使用；
-* 开发者也可以在本 Git Repo 的 release 版本中找到已经编译好的 [联网授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E9%9D%9E%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83) SDK 的 aar 或 jar 包；
+* 开发者也可以在本 Git Repo 的 release 版本中找到已经编译好的 [联网授权版本](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E9%9D%9E%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83) SDK 的 aar 或 jar 包；
 * 如果再 SDK 的开发和使用中遇到问题，欢迎加入 Face++ 讨论群与诸多高手一同探讨（QQ群:152169097）。
 
 3. SDK 兼容性
