@@ -35,17 +35,19 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
     * 【对于非联网授权的 SDK】 将`FaceppDemo/build.gradle` 下导入联网授权 SDK 的代码注释掉；将 `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码也都注释掉；
 
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_032.png)
 
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_027.png)
 
 * 添加 API_KEY 和 API_SECRET
 
     * 【对于联网授权的 SDK】 需要将 api_key 和 api_secret 填写到 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得，你也可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)学习如何申请 api_key 和 api_secret）；
 
-![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_027.png)
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_030.png)
 
     * 【对于非联网授权的 SDK】将 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中的 API_KEY 和 API_SECRET 赋值为空字符串 `""`；
 
-![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_027.png)
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_031.png)
 
 4. 配置 Bundle ID（ApplicationID）
 ---
