@@ -1,1 +1,30 @@
-TODO
+本页教程只适合使用 Android Studio 的开发者，如果您是使用 Eclipse 开发的，请移步至 [运行一个 Demo (Eclipse)]()。
+
+1. 下载 Demo 源码
+---
+
+如果你还没有下载过源码，可以运行以下命令下载 Demo 源码。
+
+```shell
+git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
+```
+
+2. 添加人脸 SDK 的 aar 包
+---
+
+* 打开 Android Studio，选择 Open an existing Android Studio project，打开 `FaceppDemo` 目录；
+
+* 在等待一小会儿之后， Android Studio 就成功打开了这个项目，这个时候会提示找不到 aar 包，你需要按照后续步骤导入 aar 包；
+
+* 将已经[打包好的人脸 SDK 的 aar 包](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) 拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
+
+* 将 model（算法模型）拷贝到 `FaceppDemo/FaceppDemoUI/src/main/res/raw` 目录下；
+
+3. 配置授权管理
+---
+
+* 添加授权管理 SDK
+
+    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK)的 aar 包拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
+
+    * 【对于非联网授权的 SDK】 将`FaceppDemo/build.gradle` 下导入联网授权 SDK 的代码注释掉；将 `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码也都注释掉；
