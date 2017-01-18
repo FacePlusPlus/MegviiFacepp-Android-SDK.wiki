@@ -1,3 +1,5 @@
+本页教程只适合使用 Eclipse 的开发者，如果您是使用 Android Studio 开发的，请移步至 [运行一个 Demo](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo)。
+
 1. 下载 Demo 源码
 ---
 
