@@ -42,7 +42,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
 * 添加授权管理 SDK
 
-    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK)的 jar + *.so 包拷贝到 `EclipseFaceppDemo/FaceppDemoUI/libs` 目录下；(_注：在官网下载的 SDK 包中也包含了已经编译好的**联网授权管理 SDK**，你也可以选择直接使_)
+    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK)的 jar + \*.so 包拷贝到 `EclipseFaceppDemo/FaceppDemoUI/libs` 目录下；(_注：在官网下载的 SDK 包中也包含了已经编译好的**联网授权管理 SDK**，你也可以选择直接使_)
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_034.png)
     * 【对于非联网授权的 SDK】将 `EclipseFaceppDemo/FaceppDemo/src/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码都注释掉；（同时需要注释掉 import）
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_037.png)
