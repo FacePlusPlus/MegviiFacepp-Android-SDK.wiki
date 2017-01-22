@@ -31,6 +31,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * 打开 Eclipse，选择 File > Import > Android > Existing Android Code Into Workspace，并且找到下载好的代码选择 `EclipseFaceppDemo` 目录，并确认；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_041.png)
     * 导入的工程有两个，其中 FaceppDemoUI 是一个 Library Project，而 FaceppDemo 是使用了该 Library 的一个项目，只有一个启动页面；
+    * 建议在导入工程时对项目名字重新配置，避免与你现有 workspace 中的项目重名；
 
 * 将已经[打包好的人脸 SDK 的 jar + *.so 包](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) 拷贝到 `EclipseFaceppDemo/FaceppDemoUI/libs` 目录下；(_注：这里的 `android-support-v4.jar` 是默认已经有的；在官网下载的 SDK 包中也包含了已经编译好的**人脸 SDK 的jar + \*.so 包**，你也可以选择直接使_)
 
