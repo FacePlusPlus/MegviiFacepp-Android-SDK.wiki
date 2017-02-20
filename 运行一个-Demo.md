@@ -9,7 +9,14 @@
 git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 ```
 
-2. 添加人脸 SDK 的 aar 包
+2. 从官网下载 Face++ 人脸 SDK
+---
+
+登录 [Face++ 官网](https://www.faceplusplus.com.cn/) 选择人脸识别 > SDK > Android，下载 Android SDK。（对于非联网授权的用户，会直接从客服那儿获取到 SDK）
+<br>![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_001.png)
+
+
+3. 添加人脸 SDK 的 aar 包
 ---
 
 * 打开 Android Studio，选择 Open an existing Android Studio project，打开 `FaceppDemo` 目录；
@@ -17,18 +24,18 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
 * 在等待一小会儿之后， Android Studio 就成功打开了这个项目，这个时候会提示找不到 aar 包，你需要按照后续步骤导入 aar 包；
 
-* 将已经[打包好的人脸 SDK 的 aar 包](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) 拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；(_注：在官网下载的 SDK 包中也包含了已经编译好的**人脸 SDK 的 aar 包**，你也可以选择直接使_)
+* 将官网下载的 SDK 包中的**人脸 SDK 的 aar 包**直接拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_025.png)
 
 * 将 model（算法模型）拷贝到 `FaceppDemo/FaceppDemoUI/src/main/res/raw` 目录下；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_026.png)
 
-3. 配置授权管理
+4. 配置授权管理
 ---
 
 * 添加授权管理 SDK
 
-    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK)的 aar 包拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；(_注：在官网下载的 SDK 包中也包含了已经编译好的**联网授权管理的 aar 包**，你也可以选择直接使_)
+    * 【对于联网授权的 SDK】将在官网下载的 SDK 包中的**联网授权管理的 aar 包**拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_033.png)
 
     * 【对于非联网授权的 SDK】 将`FaceppDemo/build.gradle` 下导入联网授权 SDK 的代码注释掉；将 `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码也都注释掉；
@@ -37,7 +44,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
 * 添加 API_KEY 和 API_SECRET
 
-    * 【对于联网授权的 SDK】 需要将 api_key 和 api_secret 填写到 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得，你也可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)学习如何申请 api_key 和 api_secret）；
+    * 【对于联网授权的 SDK】 需要将正式的 api_key 和 api_secret 填写到 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得，你也可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)学习如何申请 api_key 和 api_secret）；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_030.png)
 
     * 【对于非联网授权的 SDK】将 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中的 API_KEY 和 API_SECRET 赋值为空字符串 `""`；
