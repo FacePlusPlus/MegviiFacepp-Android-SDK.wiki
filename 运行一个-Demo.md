@@ -50,7 +50,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
     * 【对于非联网授权的 SDK】将 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中的 API_KEY 和 API_SECRET 赋值为空字符串 `""`；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_031.png)
 
-4. 配置 Bundle ID（ApplicationID）
+5. 配置 Bundle ID（ApplicationID）
 ---
 
 * 将项目中的 bundle-id，修改为与你在官网上设置的相同。如果你不会在官网上配置 bundle-id，可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)。
@@ -58,14 +58,14 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * 将 `FaceppDemo/app/build.gradle(Module.app)` 中的 `appliactionId` 字段修改为对应的 bundle-id，后同步 gradle 配置即可；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_028.png)
 
-5. 运行 Demo
+6. 运行 Demo
 ---
 
 将设备接到电脑上后，点击运行按钮，即可看到真机运行效果了。
 
 ![Face++ Demo 运行](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_029.png)
 
-6. 下一步
+7. 下一步
 ---
 
 恭喜你已经完成了入门教程，接下来你可以进一步学习 [Face++ Android SDK 的 API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/Facepp-Android-API) 接口，更好的使用我们提供的人脸算法来进行开发，为你的 APP 添加智能的 AI。
