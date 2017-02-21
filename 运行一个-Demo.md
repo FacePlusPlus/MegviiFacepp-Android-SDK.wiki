@@ -25,7 +25,10 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * 在等待一小会儿之后， Android Studio 就成功打开了这个项目，这个时候会提示找不到 aar 包，你需要按照后续步骤导入 aar 包；
 
 * 将官网下载的 SDK 包中的**人脸 SDK 的 aar 包**直接拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
-<br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_025.png)
+
+ ![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_42.png)
+
+ <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_025.png)
 
 * 将 model（算法模型）拷贝到 `FaceppDemo/FaceppDemoUI/src/main/res/raw` 目录下；
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_026.png)
@@ -36,6 +39,9 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * 添加授权管理 SDK
 
     * 【对于联网授权的 SDK】将在官网下载的 SDK 包中的**联网授权管理的 aar 包**拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
+
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_43.png)
+
 <br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_033.png)
 
     * 【对于非联网授权的 SDK】 将`FaceppDemo/build.gradle` 下导入联网授权 SDK 的代码注释掉；将 `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码也都注释掉；
