@@ -46,4 +46,4 @@ Note: in the SDK downloaded from Face++ webiste, a compiled static library has a
 5. Next Step
 ---
 
-* After compiling a static library, you can refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo) for how to use this SDK to build a simple app with face detection features.
+* After compiling a static library, you can refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo) for how to use this SDK to build a simple app with face detection features.
