@@ -45,7 +45,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
     * [Online Licensing version SDK] Copy compiled [Online Licensing Manager SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK) jar + \*.so file to `EclipseFaceppDemo/FaceppDemoUI/libs` folder; (The SDK downloaded from Face++ website contains compiled **Online Licensing Manager SDK aar file**, which you can directly use)
 
-![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_034.png)
+    ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_034.png)
 
     * [Offline Licensing version SDK] Comment out the code after `if` block in `void network()` function in `EclipseFaceppDemo/FaceppDemo/src/com/facepp/demo/LoadingActivity.java`; (Also comment out code related to import)
 
@@ -54,7 +54,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * Add API_KEY and API_SECRET
     * [Online Licensing version SDK] Add your api_key and api_secret into `EclipseFaceppDemo/FaceppDemoUI/src/com/facepp/library/util/Util.java` (api_key and api_secret are credentials to use Face++ cloud services, which can be accessed in [Face++ Console](https://console.faceplusplus.com/dashboard); Check the [tutorial](https://console.faceplusplus.com/documents/5671789) to learn about how to get api_key and api_secret);
 
-![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_040.png)
+    ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_040.png)
 
     * [Offline Licensing version SDK] Assign null value `""` to API_KEY and API_SECRET in `EclipseFaceppDemo/FaceppDemoUI/src/com/facepp/library/util/Util.java`;
 
