@@ -1,4 +1,4 @@
-This tutorial is for developers using Eclipse. Please refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo) if you are using Android Studio.
+This tutorial is for developers using Eclipse. Please refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo) if you are using Android Studio.
 
 1. Download Demo Source Code
 ---
@@ -32,7 +32,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
     * There will be two projects imported into Eclipse. FaceppDemoUI is a library project, while FaceppDemo is a project using this library, which only contains a launching page;
     * It is suggested that you reset the project name when importing project, in order to avoid name collision with existing workspace project;
 
-* Copy the [compiled Face SDK jar + *.so file](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) to `EclipseFaceppDemo/FaceppDemoUI/libs` folder; (`android-support-v4.jar` is contained by default. The SDK downloaded from Face++ website contains compiled **Face SDK jar + *.so file**, which you can directly use)
+* Copy the [compiled Face SDK jar + *.so file](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Get-Started) to `EclipseFaceppDemo/FaceppDemoUI/libs` folder; (`android-support-v4.jar` is contained by default. The SDK downloaded from Face++ website contains compiled **Face SDK jar + *.so file**, which you can directly use)
 
 * Copy algorithm model to `EclipseFaceppDemo/FaceppDemoUI/res/raw` folder.
 
@@ -79,6 +79,6 @@ Connect your device with computer, click run button, you will then be able to ru
 6. Next Step
 ---
 
-Congratulations! You've finished this tutorial. You can refer to [Face++ Android SDK API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/Facepp-Android-API), to learn more about how to use Face++ algorithms to power your applications.
+Congratulations! You've finished this tutorial. You can refer to [Face++ Android SDK API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Facepp-Android-API), to learn more about how to use Face++ algorithms to power your applications.
 
 
