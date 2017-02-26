@@ -31,7 +31,8 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
     * [Online Licensing version SDK] Copy compiled [Online Licensing Manager SDK](https://github.com/FacePlusPlus/MegviiLicMgr-Android-SDK) aar file to `FaceppDemo/FaceppDemoUI/libs` folder: (The SDK downloaded from Face++ website contains compiled **Online Licensing Manager SDK aar file**, which you can directly use)
 
-![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_033.png)
+    ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_033.png)
+
     * [Offline Licensing version SDK] Comment out the code about importing LicMgr SDK in `FaceppDemo/build.gradle`; And in `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java`, comment out the code after `if` block in `void network()` function;
 
 ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_032.png)
