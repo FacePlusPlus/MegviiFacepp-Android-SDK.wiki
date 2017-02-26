@@ -27,7 +27,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
 * Open Eclipse，choose `File > Import > Android > Existing Android Code Into Workspace`，choose `EclipseFaceppDemo` folder;
 
-![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_041.png)
+    ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_041.png)
 
     * There will be two projects imported into Eclipse. FaceppDemoUI is a library project, while FaceppDemo is a project using this library, which only contains a launching page;
     * It is suggested that you reset the project name when importing project, in order to avoid name collision with existing workspace project;
