@@ -40,19 +40,20 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
     * 【对于联网授权的 SDK】将在官网下载的 SDK 包中的**联网授权管理的 aar 包**拷贝到 `FaceppDemo/FaceppDemoUI/libs` 目录下；
 
-![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_43.png)
+    ![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_43.png)
 
-<br>
     ![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_033.png)
 
     * 【对于非联网授权的 SDK】 将`FaceppDemo/build.gradle` 下导入联网授权 SDK 的代码注释掉；将 `FaceppDemo/app/src/main/java/com/facepp/demo/LoadingActivity.java` 代码中 `void network()` 函数 `if` 语句块后面的代码也都注释掉；
-<br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_032.png)
-<br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_027.png)
+
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_032.png)
+
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_027.png)
 
 * 添加 API_KEY 和 API_SECRET
 
     * 【对于联网授权的 SDK】 需要将正式的 api_key 和 api_secret 填写到 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得，你也可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)学习如何申请 api_key 和 api_secret）；
-<br>
+
     ![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_030.png)
 
     * 【对于非联网授权的 SDK】将 `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` 中的 API_KEY 和 API_SECRET 赋值为空字符串 `""`；
@@ -64,7 +65,8 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 * 将项目中的 bundle-id，修改为与你在官网上设置的相同。如果你不会在官网上配置 bundle-id，可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)。
 
 * 将 `FaceppDemo/app/build.gradle(Module.app)` 中的 `appliactionId` 字段修改为对应的 bundle-id，后同步 gradle 配置即可；
-<br>![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_028.png)
+
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_028.png)
 
 6. 运行 Demo
 ---
