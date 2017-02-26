@@ -18,5 +18,5 @@ Wiki [English]
 * [Release List](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/releases)
 * [Get Started](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Get-Started)
 * [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo)
-    * [Deploy a Demo (Eclipse)](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo)
-* [Face++ iOS API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Facepp-iOS-API)
+    * [Deploy a Demo (Eclipse)](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo-(Eclipse))
+* [Face++ Android API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Facepp-Android-API)
