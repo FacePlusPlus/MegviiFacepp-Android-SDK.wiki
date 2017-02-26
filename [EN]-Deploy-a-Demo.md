@@ -43,7 +43,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
     * [Online Licensing version SDK] Add your api_key and api_secret into `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java` (api_key and api_secret are credentials to use Face++ cloud services, which can be accessed in [Face++ Console](https://console.faceplusplus.com/dashboard); Check the [tutorial](https://console.faceplusplus.com/documents/5671789) to learn about how to get api_key and api_secret);
 
-![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_030.png)
+    ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_030.png)
 
     * [Offline Licensing version SDK] Assign null value `""` to API_KEY and API_SECRET in `FaceppDemo/FaceppDemoUI/src/main/java/com/facepp/library/util/Util.java`;
 
