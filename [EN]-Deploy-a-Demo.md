@@ -1,4 +1,4 @@
-This tutorial is for developers using Android Studio. Please refer to [Deploy a Demo (Eclipse)](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo(Eclipse)) if you are using Eclipse.
+This tutorial is for developers using Android Studio. Please refer to [Deploy a Demo (Eclipse)](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Deploy-a-Demo-(Eclipse)) if you are using Eclipse.
 
 1. Download Demo Source Code
 ---
@@ -16,7 +16,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK.git
 
 * Android Studio will then prompt that cannot find aar file, so the next step will be importing aar file;
 
-* Copy the [compiled Face SDK aar file](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) to `FaceppDemo/FaceppDemoUI/libs` folder: (The SDK downloaded from Face++ website contains compiled **Face SDK aar file**, which you can directly use)
+* Copy the [compiled Face SDK aar file](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Get-Started) to `FaceppDemo/FaceppDemoUI/libs` folder: (The SDK downloaded from Face++ website contains compiled **Face SDK aar file**, which you can directly use)
 
 ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_025.png)
 
@@ -68,4 +68,4 @@ Connect your device with computer, click run button, you will then be able to ru
 6. Next Step
 ---
 
-Congratulations! You've finished this tutorial. You can refer to [Face++ Android SDK API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/Facepp-Android-API), to learn more about how to use Face++ algorithms to power your applications.
+Congratulations! You've finished this tutorial. You can refer to [Face++ Android SDK API](https://github.com/FacePlusPlus/MegviiFacepp-Android-SDK/wiki/%5BEN%5D-Facepp-Android-API), to learn more about how to use Face++ algorithms to power your applications.
